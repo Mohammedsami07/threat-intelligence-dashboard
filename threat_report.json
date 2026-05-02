@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-05-02T15:28:38.819439",
+  "analyst": "Mohammed Sami Amanullah",
+  "total_ips_checked": 5,
+  "results": [
+    {
+      "ip": "8.8.8.8",
+      "score": 0,
+      "risk_level": "CLEAN",
+      "country": "US",
+      "isp": "Google LLC",
+      "total_reports": 59,
+      "is_tor": false
+    },
+    {
+      "ip": "1.1.1.1",
+      "score": 0,
+      "risk_level": "CLEAN",
+      "country": "AU",
+      "isp": "APNIC and Cloudflare DNS Resolver project",
+      "total_reports": 212,
+      "is_tor": false
+    },
+    {
+      "ip": "185.220.101.45",
+      "score": 90,
+      "risk_level": "HIGH RISK \ud83d\udea8",
+      "country": "DE",
+      "isp": "Network for Tor-Exit traffic.",
+      "total_reports": 103,
+      "is_tor": true
+    },
+    {
+      "ip": "89.248.167.131",
+      "score": 100,
+      "risk_level": "HIGH RISK \ud83d\udea8",
+      "country": "NL",
+      "isp": "FiberXpress BV",
+      "total_reports": 7767,
+      "is_tor": false
+    },
+    {
+      "ip": "192.168.1.1",
+      "score": 0,
+      "risk_level": "CLEAN",
+      "country": null,
+      "isp": null,
+      "total_reports": 4,
+      "is_tor": false
+    }
+  ]
+}
